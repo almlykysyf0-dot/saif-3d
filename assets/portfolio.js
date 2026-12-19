@@ -47,7 +47,7 @@
       </div></div>`;
     dialog.querySelector('.dismiss').onclick=()=>dialog.close();
     dialog.querySelector('.copy-link').onclick=async e=>{
-      const link=window.Saif.site+'?work='+id+'#project';
+      const link=window.Saif.site+'?lang='+(l?'en':'ar')+'&work='+id+'#project';
       try{await navigator.clipboard.writeText(link);e.target.textContent=l?'Link copied':'نُسخ الرابط';}
       catch{const field=document.createElement('input');field.value=link;field.readOnly=true;field.dir='ltr';e.target.replaceWith(field);field.select()}
     };

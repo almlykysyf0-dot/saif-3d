@@ -1,7 +1,7 @@
 // Shared project catalogue. Each pair contains Arabic, then English.
 window.Saif = (() => {
   const github = 'https://github.com/almlykysyf0-dot';
-  const site = 'https://almlykysyf0-dot.github.io/saif-3d/';
+  const site = 'https://saif-al-mulaiki.velvetgame5.chatgpt.site/';
   const projects = [
     {
       id: 'kinza', title: ['كينزا 3D', 'Kinza 3D'], kind: '3d',
