@@ -1,0 +1,35 @@
+name: Verify the public portfolio
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check the gallery, both demos, and both versions of the CV
+        shell: bash
+        env:
+          BASE: https://almlykysyf0-dot.github.io/saif-3d/
+        run: |
+          set -euo pipefail
+          check() {
+            local path="$1" marker="$2" status
+            status=$(curl --silent --show-error --fail --proto '=https' \
+              --retry 2 --max-time 20 --output "$RUNNER_TEMP/page" \
+              --write-out '%{http_code}' "$BASE$path")
+            echo "HTTP $status $BASE$path"
+            test "$status" = 200
+            grep -aqF "$marker" "$RUNNER_TEMP/page"
+          }
+          check '' 'assets/portrait-engine.js'
+          check 'assets/portfolio.js' 'renderSaif'
+          check 'assets/projects.js' 'Unreal Engine 5'
+          check 'demos/kinza.html' 'النكهة التالية'
+          check 'demos/vision.html' 'convPosition'
+          for lang in ar en; do
+            check "cv/$lang.html" "Saif-Al-Mulaiki-${lang^^}.pdf"
+            check "cv/Saif-Al-Mulaiki-${lang^^}.pdf" '%PDF-'
+          done
