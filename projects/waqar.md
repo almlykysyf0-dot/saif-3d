@@ -2,9 +2,11 @@
 
 <p dir="rtl"><b>متجر وتطبيق للأزياء الرجالية</b></p>
 
-<a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/"><img src="../assets/waqar-cover.jpg" width="100%" alt="وقار"></a>
+<a href="https://saif-portfolio.comfytoast8.chatgpt.site/waqar/"><img src="../assets/waqar-cover.jpg" width="100%" alt="وقار"></a>
 
-<p align="center"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/"><strong>استعرض الواجهات</strong></a> &nbsp; · &nbsp; <a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/?lang=en">English tour</a> &nbsp; · &nbsp; <a href="https://saif-projects.lyricalbagel4.chatgpt.site/">المشروعان معًا</a></p>
+<p align="center"><a href="https://waqar-commerce.onrender.com/"><strong>فتح متجر وقار</strong></a> &nbsp; · &nbsp; <a href="https://saif-portfolio.comfytoast8.chatgpt.site/waqar/#screens">جولة في الواجهات</a> &nbsp; · &nbsp; <a href="https://saif-portfolio.comfytoast8.chatgpt.site/waqar/?lang=en">English tour</a> &nbsp; · &nbsp; <a href="https://saif-portfolio.comfytoast8.chatgpt.site/">المشروعان معًا</a></p>
+
+<p dir="rtl">بعد فترة من عدم الاستخدام، قد يستغرق فتح الموقع نحو دقيقة حتى تعيد Render تشغيله. يمكنك تصفّح صور الواجهات أثناء الانتظار.</p>
 
 <p dir="rtl">بنيت وقار لأربط تجربة المتسوّق بعمل المتجر والسائق. يبدأ الطلب باختيار قطعة، ثم يمرّ بالمخزون والتجهيز والتوصيل.</p>
 
@@ -39,8 +41,10 @@
 
 **Flutter · Dart · Laravel · MySQL**
 
+[Open WAQAR](https://waqar-commerce.onrender.com/) · After a period of inactivity, Render may take about a minute to start the site. Explore the screenshots while you wait.
+
 I built WAQAR to connect the shopper, the store team and the driver. A single order moves from product selection through stock checks, fulfilment and delivery. The part I’m proudest of is the connection between the storefront and the work behind it. A customer can save an item today and return after the price changes or their size sells out. The server checks the current price and stock at checkout.
 
 ---
 
-<p align="center"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/">وقار</a> &nbsp; · &nbsp; <a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/">سفركو</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/README.md">كل المشاريع</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot">حسابي</a></p>
+<p align="center"><a href="https://saif-portfolio.comfytoast8.chatgpt.site/waqar/">وقار</a> &nbsp; · &nbsp; <a href="https://saif-portfolio.comfytoast8.chatgpt.site/safarko/">سفركو</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/README.md">كل المشاريع</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot">حسابي</a></p>

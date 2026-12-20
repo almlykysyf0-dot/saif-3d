@@ -2,9 +2,11 @@
 
 <p dir="rtl"><b>منصة لإدارة السفر والحجوزات بين اليمن والسعودية</b></p>
 
-<a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/"><img src="../assets/safarko-cover.jpg" width="100%" alt="سفركو"></a>
+<a href="https://saif-portfolio.comfytoast8.chatgpt.site/safarko/"><img src="../assets/safarko-cover.jpg" width="100%" alt="سفركو"></a>
 
-<p align="center"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/"><strong>استعرض الواجهات</strong></a> &nbsp; · &nbsp; <a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/?lang=en">English tour</a> &nbsp; · &nbsp; <a href="https://saif-projects.lyricalbagel4.chatgpt.site/">المشروعان معًا</a></p>
+<p align="center"><a href="https://safarko-travel-platform.onrender.com/"><strong>فتح منصة سفركو</strong></a> &nbsp; · &nbsp; <a href="https://saif-portfolio.comfytoast8.chatgpt.site/safarko/#screens">جولة في الواجهات</a> &nbsp; · &nbsp; <a href="https://saif-portfolio.comfytoast8.chatgpt.site/safarko/?lang=en">English tour</a> &nbsp; · &nbsp; <a href="https://saif-portfolio.comfytoast8.chatgpt.site/">المشروعان معًا</a></p>
+
+<p dir="rtl">بعد فترة من عدم الاستخدام، قد يستغرق فتح الموقع نحو دقيقة حتى تعيد Render تشغيله. يمكنك تصفّح صور الواجهات أثناء الانتظار.</p>
 
 <p dir="rtl">بنيت سفركو لتجمع البحث عن الرحلة وحجز المقعد مع عمل مكتب السفر والسائق. يتابع كل طرف الرحلة نفسها من واجهته.</p>
 
@@ -45,8 +47,10 @@
 
 **Laravel · PHP · Blade · MySQL**
 
+[Open Safarko](https://safarko-travel-platform.onrender.com/) · After a period of inactivity, Render may take about a minute to start the site. Explore the screenshots while you wait.
+
 I built Safarko to bring trip search and seat booking together with the work of travel offices and drivers. Each person follows the same journey from a different view. The last seat was the challenge I cared about most. When two passengers try to reserve it at the same time, the system needs to decide who gets it before updating availability. I used temporary holds and wrote a test for competing requests.
 
 ---
 
-<p align="center"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/">وقار</a> &nbsp; · &nbsp; <a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/">سفركو</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/README.md">كل المشاريع</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot">حسابي</a></p>
+<p align="center"><a href="https://saif-portfolio.comfytoast8.chatgpt.site/waqar/">وقار</a> &nbsp; · &nbsp; <a href="https://saif-portfolio.comfytoast8.chatgpt.site/safarko/">سفركو</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/README.md">كل المشاريع</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot">حسابي</a></p>

@@ -1,7 +1,7 @@
 // Shared project catalogue. Each pair contains Arabic, then English.
 window.Saif = (() => {
   const github = 'https://github.com/almlykysyf0-dot';
-  const site = 'https://saif-al-mulaiki.velvetgame5.chatgpt.site/';
+  const site = 'https://saif-portfolio.comfytoast8.chatgpt.site/portfolio/';
   const projects = [
     {
       id: 'kinza', title: ['كينزا 3D', 'Kinza 3D'], kind: '3d',
@@ -18,16 +18,16 @@ window.Saif = (() => {
       cv:['مختبر عربي يشرح الالتفاف والتجميع والتسطيح عبر 13 محطة تفاعلية.', 'An Arabic learning lab with 13 interactive stops on convolution, pooling and flattening.']
     },
     {
-      id:'safarko', title:['سفركو','Safarko'], kind:'web',
+      id:'safarko', live:'https://safarko-travel-platform.onrender.com/', tour:'https://saif-portfolio.comfytoast8.chatgpt.site/safarko/', cta:['فتح منصة سفركو','Open Safarko'], title:['سفركو','Safarko'], kind:'web',
       sub:['البحث عن الرحلات والحجز', 'Travel search and booking'],
-      text:['بدأت من سؤال المسافر عن الرحلة المناسبة بين اليمن والسعودية. جمعت مواعيد الانطلاق والأسعار والمقاعد في واجهة واحدة، وربطت الحجز التجريبي بمتابعة الطلبات لدى المكتب. البيانات تجريبية. الرابط العام يعرض نسخة الواجهة الأولى.', 'I designed a booking flow for travel between Yemen and Saudi Arabia, connecting schedules, prices and seat selection to an office dashboard. The demo uses sample data. The public repository shows an earlier interface.'],
-      tech:['Laravel','MySQL','JavaScript'],image:'safarko.webp',repo:'safarko',
+      text:['بدأت من سؤال المسافر عن الرحلة المناسبة بين اليمن والسعودية. جمعت مواعيد الانطلاق والأسعار والمقاعد في واجهة واحدة، وربطت الحجز التجريبي بمتابعة الطلبات لدى المكتب. البيانات تجريبية. يمكنك تجربة الموقع أو تصفّح صور الواجهات.', 'I designed a booking flow for travel between Yemen and Saudi Arabia, connecting schedules, prices and seat selection to an office dashboard. The demo uses sample data. Explore the live site or browse the interface tour.'],
+      tech:['Laravel','MySQL','JavaScript'],image:'safarko.webp',
       cv:['منصة تجريبية تجمع البحث عن الرحلات وحجز المقاعد ومتابعة الطلبات من المكتب.', 'A travel demo for searching schedules, reserving seats and reviewing bookings at the office.']
     },
     {
-      id:'waqar', title:['وقار','WAQAR'], kind:'mobile',
+      id:'waqar', live:'https://waqar-commerce.onrender.com/', tour:'https://saif-portfolio.comfytoast8.chatgpt.site/waqar/', cta:['فتح متجر وقار','Open WAQAR'], title:['وقار','WAQAR'], kind:'mobile',
       sub:['متجر للأزياء الرجالية', 'Menswear storefront'],
-      text:['صمّمت رحلة الطلب من تصفّح الأزياء واختيار القطعة إلى متابعة التوصيل. يربط التطبيق واجهة العميل بلوحة الإدارة وواجهة السائق عبر خدمات Laravel. أشارك هنا معاينة الواجهات فقط.', 'I designed the path from browsing menswear to tracking a delivery. A Laravel API connects the Flutter storefront, admin workspace and driver view. This showcase features the interface only.'],
+      text:['صمّمت رحلة الطلب من تصفّح الأزياء واختيار القطعة إلى متابعة التوصيل. يربط التطبيق واجهة العميل بلوحة الإدارة وواجهة السائق عبر خدمات Laravel. يمكنك زيارة المتجر أو تصفّح صور الواجهات.', 'I designed the path from browsing menswear to tracking a delivery. A Laravel API connects the Flutter storefront, admin workspace and driver view. Visit the storefront or take the interface tour.'],
       tech:['Flutter','Laravel','MySQL'],image:'waqar.webp', second:'catalog.webp',
       cv:['تطبيق متجر يربط العميل والإدارة والسائق بواجهات للمنتجات والطلبات والتوصيل.', 'A mobile shop connecting customers, store managers and drivers across orders and delivery.']
     },

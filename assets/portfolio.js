@@ -34,7 +34,8 @@
     const p=projects.find(p=>p.id===id&&!p.demo);
     if(!p)return;
     const l=lang;
-    const code=p.repo?www(github+'/'+p.repo,p.id==='safarko'?(l?'Early web UI':'الواجهة الأولى'):'GitHub'):'';
+    const code=p.live?www(p.live,p.cta[l])+www(p.tour+'?lang='+(l?'en':'ar')+'#screens',l?'View screens':'جولة في الواجهات'):(p.repo?www(github+'/'+p.repo,'GitHub'):'');
+    const loadingNote=p.live?'<p style="font-size:1rem;margin-top:16px">'+(l?'After a period of inactivity, Render may take about a minute to start the site. Explore the screenshots while you wait.':'بعد فترة من عدم الاستخدام، قد يستغرق فتح الموقع نحو دقيقة حتى تعيد Render تشغيله. يمكنك تصفّح صور الواجهات أثناء الانتظار.')+'</p>':'';
     const releases=p.release?www(github+'/'+p.repo+'/releases',l?'Releases':'الإصدارات'):'';
     dialog.innerHTML=`<div class="viewer-inner" data-lenis-prevent>
       <button class="dismiss" aria-label="${l?'Close':'إغلاق'}" type="button" autofocus>×</button>
@@ -43,11 +44,11 @@
        <span class="eyebrow">${labels[p.kind][l]}</span>
        <h2 id="view-title">${p.title[l]}</h2><p>${p.text[l]}</p>
        <ul class="tags">${p.tech.map(t=>'<li dir="ltr">'+t+'</li>').join('')}</ul>
-       <div class="more-links">${code}${releases}<button class="outline copy-link" type="button">${l?'Copy project link':'نسخ رابط المشروع'}</button></div>
+       <div class="more-links">${code}${releases}<button class="outline copy-link" type="button">${l?'Copy project link':'نسخ رابط المشروع'}</button></div>${loadingNote}
       </div></div>`;
     dialog.querySelector('.dismiss').onclick=()=>dialog.close();
     dialog.querySelector('.copy-link').onclick=async e=>{
-      const link=window.Saif.site+'?lang='+(l?'en':'ar')+'&work='+id+'#project';
+      const link=p.tour?p.tour+'?lang='+(l?'en':'ar'):window.Saif.site+'?lang='+(l?'en':'ar')+'&work='+id+'#project';
       try{await navigator.clipboard.writeText(link);e.target.textContent=l?'Link copied':'نُسخ الرابط';}
       catch{const field=document.createElement('input');field.value=link;field.readOnly=true;field.dir='ltr';e.target.replaceWith(field);field.select()}
     };
